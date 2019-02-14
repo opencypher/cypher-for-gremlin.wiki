@@ -14,7 +14,7 @@ Instructions for running integration tests are described in [testware package](h
 
 ## Cypher extensions
 
-Some functionality is exclusive to Gremlin Servers with [Cypher extensions](tinkerpop/cypher-gremlin-extensions), commonly provided by the [Cypher Gremlin Server plugin](tinkerpop/cypher-gremlin-server-plugin).
+Some functionality is exclusive to Gremlin Servers with [Cypher extensions](tinkerpop/cypher-gremlin-extensions), commonly provided by the [Cypher Gremlin Server plugin](../tinkerpop/cypher-gremlin-server-plugin).
 
 ## Flavors
 
