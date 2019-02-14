@@ -1,10 +1,10 @@
 Cypher for Gremlin is tested on following Gremlin implementations:
 
-* [TinkerGraph with Extensions](#tinkergraph-with-extensions)
+* [TinkerGraph with Extensions](#tinkergraph-with-cypher-extensions)
 * [TinkerGraph](#tinkergraph)
 * [Neptune](#neptune)
 * [CosmosDB](#cosmos-db)
-* [JanusGraph](#janusgraph)
+* [JanusGraph](#janusgraph-with-cypher-plugin)
 
 Each Gremlin implementation has its own specifics, supported features and limitations. Refer to [excluded categories](https://github.com/opencypher/cypher-for-gremlin/tree/master/testware/integration-tests/src/test/java/org/opencypher/gremlin/groups) in [test suites](https://github.com/opencypher/cypher-for-gremlin/tree/master/testware/integration-test-suites/src/test/java/org/opencypher/gremlin/suites) and [SpecificsTest](https://github.com/opencypher/cypher-for-gremlin/blob/master/testware/integration-tests/src/test/java/org/opencypher/gremlin/queries/SpecificsTest.java#L43) to get overview what is supported for each implementation. Each [category](https://github.com/opencypher/cypher-for-gremlin/tree/master/testware/integration-tests/src/test/java/org/opencypher/gremlin/groups) has subcategories with description and examples.
 
@@ -20,7 +20,7 @@ Some functionality is exclusive to Gremlin Servers with [Cypher extensions](tink
 
 For some implementations, flavor needs to be configured to adapt the query for system specifics. See flavor configuration for [client](https://github.com/opencypher/cypher-for-gremlin/tree/master/tinkerpop/cypher-gremlin-server-client) and [console](https://github.com/opencypher/cypher-for-gremlin/tree/master/tinkerpop/cypher-gremlin-console-plugin#usage).
 
-# TinkerGraph with Extensions
+# TinkerGraph with Cypher Extensions
 
 Tests are executed on [TinkerGraph](http://tinkerpop.apache.org/docs/current/reference/#tinkergraph-gremlin) with [Gremlin Cypher Extensions](https://github.com/opencypher/cypher-for-gremlin/tree/master/tinkerpop/cypher-gremlin-extensions)
 
@@ -34,7 +34,7 @@ Tests are executed on [TinkerGraph](http://tinkerpop.apache.org/docs/current/ref
 * [Integration tests](https://github.com/opencypher/cypher-for-gremlin/blob/master/testware/integration-test-suites/src/test/java/org/opencypher/gremlin/suites/NativeTranslationSuite.java) passing: **359/359**
 * In addition to integration tests, [openCypher TCK](https://github.com/opencypher/cypher-for-gremlin/tree/master/testware/tck) is executed for this implementation. See [Language Support](https://github.com/opencypher/cypher-for-gremlin#language-support) for details
 
-# JanusGraph with Plugin
+# JanusGraph with Cypher Plugin
 
 Tests are executed on [JanusGraph](http://janusgraph.org/) version: 0.3.1
 * [Gremlin Server Cypher Plugin](https://github.com/opencypher/cypher-for-gremlin/tree/master/tinkerpop/cypher-gremlin-server-plugin)
