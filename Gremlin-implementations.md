@@ -1,14 +1,22 @@
 Cypher for Gremlin is tested on following Gremlin implementations:
 
-* [TinkerGraph with Extensions]()
-* [TinkerGraph]()
-* [Neptune]()
-* [CosmosDB]()
-* [JanusGraph]()
+* [TinkerGraph with Extensions](#tinkergraph-with-extensions)
+* [TinkerGraph](#tinkergraph)
+* [Neptune](#neptune)
+* [CosmosDB](#cosmos-db)
+* [JanusGraph](#janusgraph)
 
 Instructions for running integration tests are described in [testware package](https://github.com/opencypher/cypher-for-gremlin/tree/master/testware).
 
-⚠ Note that for cloud databases Neptune and CosmosDB test results may differ (and were previously found to differ) depending on the time of the execution, probably related to internal database changes.
+⚠ Note that for cloud databases Neptune and CosmosDB test results may differ (and were previously found to differ) depending on the time of the execution. This might be related to internal database changes.
+
+## Cypher extensions
+
+Some functionality is exclusive to Gremlin Servers with [Cypher extensions](tinkerpop/cypher-gremlin-extensions), commonly provided by the [Cypher Gremlin Server plugin](tinkerpop/cypher-gremlin-server-plugin).
+
+## Flavors
+
+For some implementations, flavor needs to be configured to adapt the query for system specifics. See flavor configuration for [client](https://github.com/opencypher/cypher-for-gremlin/tree/master/tinkerpop/cypher-gremlin-server-client) and [console](https://github.com/opencypher/cypher-for-gremlin/tree/master/tinkerpop/cypher-gremlin-console-plugin#usage)
 
 # TinkerGraph with Extensions
 
