@@ -36,7 +36,7 @@ Tests are executed on [TinkerGraph](http://tinkerpop.apache.org/docs/current/ref
 
 # JanusGraph with Plugin
 
-[JanusGraph](http://janusgraph.org/) version: 0.3.1
+Tests are executed on [JanusGraph](http://janusgraph.org/) version: 0.3.1
 * [Gremlin Server Cypher Plugin](https://github.com/opencypher/cypher-for-gremlin/tree/master/tinkerpop/cypher-gremlin-server-plugin)
 * [Integration tests](https://github.com/opencypher/cypher-for-gremlin/blob/master/testware/integration-test-suites/src/test/java/org/opencypher/gremlin/suites/JanusGraphSuite.java) passing: **413/428**
 * See specifics [description](https://github.com/opencypher/cypher-for-gremlin/blob/master/testware/integration-tests/src/test/java/org/opencypher/gremlin/groups/SkipWithJanusGraph.java)
