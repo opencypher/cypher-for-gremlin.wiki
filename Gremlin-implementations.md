@@ -34,14 +34,16 @@ Tests are executed on [TinkerGraph](http://tinkerpop.apache.org/docs/current/ref
 * [Integration tests](https://github.com/opencypher/cypher-for-gremlin/blob/master/testware/integration-test-suites/src/test/java/org/opencypher/gremlin/suites/NativeTranslationSuite.java) passing: **359/359**
 * In addition to integration tests, [openCypher TCK](https://github.com/opencypher/cypher-for-gremlin/tree/master/testware/tck) is executed for this implementation. See [Language Support](https://github.com/opencypher/cypher-for-gremlin#language-support) for details
 
-# JanusGraph
+# JanusGraph with Plugin
 
-* JanusGraph version: 0.3.1
+[JanusGraph](http://janusgraph.org/) version: 0.3.1
 * [Gremlin Server Cypher Plugin](https://github.com/opencypher/cypher-for-gremlin/tree/master/tinkerpop/cypher-gremlin-server-plugin)
 * [Integration tests](https://github.com/opencypher/cypher-for-gremlin/blob/master/testware/integration-test-suites/src/test/java/org/opencypher/gremlin/suites/JanusGraphSuite.java) passing: **413/428**
 * See specifics [description](https://github.com/opencypher/cypher-for-gremlin/blob/master/testware/integration-tests/src/test/java/org/opencypher/gremlin/groups/SkipWithJanusGraph.java)
 
 # Neptune
+
+Tests are executed on [Amazon Neptune](https://aws.amazon.com/neptune/)
 
 * Extensions are not supported
 * Test are executed with [NeptuneFlavor](https://github.com/opencypher/cypher-for-gremlin/blob/master/translation/src/main/scala/org/opencypher/gremlin/translation/ir/rewrite/NeptuneFlavor.scala)
@@ -49,6 +51,8 @@ Tests are executed on [TinkerGraph](http://tinkerpop.apache.org/docs/current/ref
 * See specifics [description](https://github.com/opencypher/cypher-for-gremlin/blob/master/testware/integration-tests/src/test/java/org/opencypher/gremlin/groups/SkipWithNeptune.java)
 
 # Cosmos DB
+
+Tests are executed on [Cosmos DB](https://docs.microsoft.com/en-us/azure/cosmos-db/graph-introduction) using Gremlin API.
 
 * Cypher support [was requested by users](https://feedback.azure.com/forums/263030-azure-cosmos-db/suggestions/19275547-support-cypher-as-a-query-language-for-graph-data), but according to [official statements](https://twitter.com/AzureCosmosDB/status/1069996104979177472) there are no plans to support Cypher.
 * Extensions are not supported
