@@ -1,0 +1,44 @@
+Cypher for Gremlin is tested on following Gremlin implementations:
+
+* [TinkerGraph with Extensions]()
+* [TinkerGraph]()
+* [Neptune]()
+* [CosmosDB]()
+* [JanusGraph]()
+
+Instructions for running integration tests are described in [testware package](https://github.com/opencypher/cypher-for-gremlin/tree/master/testware).
+
+⚠ Note that for cloud databases Neptune and CosmosDB test results may differ (and were previously found to differ) depending on the time of the execution, probably related to internal database changes.
+
+# TinkerGraph with Extensions
+
+Tests are executed on [TinkerGraph](http://tinkerpop.apache.org/docs/current/reference/#tinkergraph-gremlin) with [Gremlin Cypher Extensions](https://github.com/opencypher/cypher-for-gremlin/tree/master/tinkerpop/cypher-gremlin-extensions)
+
+* [Integration tests](https://github.com/opencypher/cypher-for-gremlin/blob/master/testware/integration-test-suites/src/test/java/org/opencypher/gremlin/suites/ExtensionsSuite.java) passing: 428/428
+* [openCypher TCK](https://github.com/opencypher/cypher-for-gremlin/tree/master/testware/tck)
+
+# TinkerGraph
+
+* Integration tests passing 359/359
+
+# JanusGraph
+
+* JanusGraph version: 0.3.1
+* [Gremlin Server Cypher Plugin](https://github.com/opencypher/cypher-for-gremlin/tree/master/tinkerpop/cypher-gremlin-server-plugin)
+* [Integration tests](https://github.com/opencypher/cypher-for-gremlin/blob/master/testware/integration-test-suites/src/test/java/org/opencypher/gremlin/suites/JanusGraphSuite.java) passing: 413/428
+* See specifics [description](https://github.com/opencypher/cypher-for-gremlin/blob/master/testware/integration-tests/src/test/java/org/opencypher/gremlin/groups/SkipWithJanusGraph.java)
+
+# Neptune
+
+* Extensions are not supported
+* Test are executed with [NeptuneFlavor](https://github.com/opencypher/cypher-for-gremlin/blob/master/translation/src/main/scala/org/opencypher/gremlin/translation/ir/rewrite/NeptuneFlavor.scala)
+* [Integration tests](https://github.com/opencypher/cypher-for-gremlin/blob/master/testware/integration-test-suites/src/test/java/org/opencypher/gremlin/suites/NeptuneSuite.java) 343/359
+* See specifics [description](https://github.com/opencypher/cypher-for-gremlin/blob/master/testware/integration-tests/src/test/java/org/opencypher/gremlin/groups/SkipWithNeptune.java)
+
+# Cosmos DB
+
+* Extensions are not supported
+* Test are executed with [CosmosDBFlavor](https://github.com/opencypher/cypher-for-gremlin/blob/master/translation/src/main/scala/org/opencypher/gremlin/translation/ir/rewrite/CosmosDBFlavor.scala)
+* Cypher support [was requested by users](https://feedback.azure.com/forums/263030-azure-cosmos-db/suggestions/19275547-support-cypher-as-a-query-language-for-graph-data), but according to [official statements](https://twitter.com/AzureCosmosDB/status/1069996104979177472) there are no plans to support Cypher.
+* [Integration tests](https://github.com/opencypher/cypher-for-gremlin/blob/master/testware/integration-test-suites/src/test/java/org/opencypher/gremlin/suites/CosmosDBSuite.java) passing 263/359
+* See specifics [description](https://github.com/opencypher/cypher-for-gremlin/blob/master/testware/integration-tests/src/test/java/org/opencypher/gremlin/groups/SkipWithCosmosDB.java)
