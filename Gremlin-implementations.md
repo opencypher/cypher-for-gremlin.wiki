@@ -1,10 +1,12 @@
 Cypher for Gremlin is tested on following Gremlin implementations:
 
-* [TinkerGraph with Extensions](#tinkergraph-with-cypher-extensions)
-* [TinkerGraph](#tinkergraph)
-* [Neptune](#neptune)
-* [CosmosDB](#cosmos-db)
-* [JanusGraph](#janusgraph-with-cypher-plugin)
+* With extensions (428 tests total)
+    - [TinkerGraph](#tinkergraph-with-cypher-extensions) `428/428`
+    - [JanusGraph](#janusgraph-with-cypher-plugin) `413/428`
+* Without extensions (359 tests total)
+    - [TinkerGraph](#tinkergraph) `359/359`
+    - [Neptune](#neptune) `343/359`
+    - [CosmosDB](#cosmos-db) `263/359`
 
 Each Gremlin implementation has its own specifics, supported features and limitations. Refer to [excluded categories](https://github.com/opencypher/cypher-for-gremlin/tree/master/testware/integration-tests/src/test/java/org/opencypher/gremlin/groups) in [test suites](https://github.com/opencypher/cypher-for-gremlin/tree/master/testware/integration-test-suites/src/test/java/org/opencypher/gremlin/suites) and [SpecificsTest](https://github.com/opencypher/cypher-for-gremlin/blob/master/testware/integration-tests/src/test/java/org/opencypher/gremlin/queries/SpecificsTest.java#L43) to get overview what is supported for each implementation. Each [category](https://github.com/opencypher/cypher-for-gremlin/tree/master/testware/integration-tests/src/test/java/org/opencypher/gremlin/groups) has subcategories with description and examples.
 
@@ -18,7 +20,7 @@ Some functionality is exclusive to Gremlin Servers with [Cypher extensions](http
 
 ## Flavors
 
-For some implementations, flavor needs to be configured to adapt the query for system specifics. See flavor configuration for [client](https://github.com/opencypher/cypher-for-gremlin/tree/master/tinkerpop/cypher-gremlin-server-client#readme) and [console](https://github.com/opencypher/cypher-for-gremlin/tree/master/tinkerpop/cypher-gremlin-console-plugin#usage).
+For some implementations, flavor needs to be configured to adapt the query for system specifics and apply workarounds for target system limitations. See flavor configuration for [client](https://github.com/opencypher/cypher-for-gremlin/tree/master/tinkerpop/cypher-gremlin-server-client#readme) and [console](https://github.com/opencypher/cypher-for-gremlin/tree/master/tinkerpop/cypher-gremlin-console-plugin#usage).
 
 # TinkerGraph with Cypher Extensions
 
