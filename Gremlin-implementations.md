@@ -18,6 +18,21 @@ Instructions for running integration tests are described in [testware package](h
 
 Some functionality is exclusive to Gremlin Servers with [Cypher extensions](https://github.com/opencypher/cypher-for-gremlin/tree/master/tinkerpop/cypher-gremlin-extensions), commonly provided by the [Cypher Gremlin Server plugin](https://github.com/opencypher/cypher-for-gremlin/tree/master/tinkerpop/cypher-gremlin-server-plugin). For example, [functions](https://github.com/opencypher/cypher-for-gremlin/blob/master/tinkerpop/cypher-gremlin-extensions/src/main/java/org/opencypher/gremlin/traversal/CustomFunctions.java#L42) and [predicates](https://github.com/opencypher/cypher-for-gremlin/blob/master/tinkerpop/cypher-gremlin-extensions/src/main/java/org/opencypher/gremlin/traversal/CustomPredicate.java#L24) that are not available in Gremlin.
 
+If extensions are installed on target server and translation happens on client side, extensions should be explicitly enabled
+so resulting query can use it. For example:
+
+* Java API:
+    ```java
+    Translator<String, GroovyPredicate> translator = Translator.builder()
+        .gremlinGroovy()
+        .enableCypherExtensions()
+        .build(TranslatorFlavor.gremlinServer());
+    ```
+* Console:
+    ```
+    :remote connect opencypher.gremlin conf/remote-objects.yaml translate gremlin+cfog_server_extensions
+    ```
+
 ## Flavors
 
 For some implementations, flavor needs to be configured to adapt the query for system specifics and apply workarounds for target system limitations. See flavor configuration for [client](https://github.com/opencypher/cypher-for-gremlin/tree/master/tinkerpop/cypher-gremlin-server-client#readme) and [console](https://github.com/opencypher/cypher-for-gremlin/tree/master/tinkerpop/cypher-gremlin-console-plugin#usage).
