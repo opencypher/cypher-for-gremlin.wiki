@@ -3,6 +3,7 @@ Cypher for Gremlin is tested on following Gremlin implementations:
 * With extensions (428 tests total)
     - [TinkerGraph](#tinkergraph-with-cypher-extensions) `428/428`
     - [JanusGraph](#janusgraph-with-cypher-plugin) `413/428`
+    - [Neo4j-Gremlin](#neo4j-gremlin-with-cypher-plugin) `419/428`
 * Without extensions (356 tests total)
     - [TinkerGraph](#tinkergraph) `359/356`
     - [Neptune](#neptune) `341/356`
@@ -57,6 +58,13 @@ Tests are executed on [JanusGraph](http://janusgraph.org/) 0.3.1
 * [Gremlin Server Cypher Plugin](https://github.com/opencypher/cypher-for-gremlin/tree/master/tinkerpop/cypher-gremlin-server-plugin) installed
 * See specifics [description](https://github.com/opencypher/cypher-for-gremlin/blob/master/testware/integration-tests/src/test/java/org/opencypher/gremlin/groups/SkipWithJanusGraph.java)
 * [Integration tests](https://github.com/opencypher/cypher-for-gremlin/blob/master/testware/integration-test-suites/src/test/java/org/opencypher/gremlin/suites/JanusGraphSuite.java#L62) passing: **413/428**
+
+# Neo4j-Gremlin with Cypher Plugin
+
+Although using Cypher for Gremlin on Neo4j does not make much sense from user perspective (Neo4j supports Cypher natively), [Neo4j-Gremlin](http://tinkerpop.apache.org/docs/current/reference/#neo4j-gremlin) is TinkerPop reference implementation so it makes sense for executing integration tests.
+
+* [Gremlin Server Cypher Plugin](https://github.com/opencypher/cypher-for-gremlin/tree/master/tinkerpop/cypher-gremlin-server-plugin) installed
+* Integration tests passing: **419/428**
 
 # Neptune
 
