@@ -1,13 +1,13 @@
 Cypher for Gremlin is tested on following Gremlin implementations:
 
-* With extensions (428 tests total)
-    - [TinkerGraph](#tinkergraph-with-cypher-extensions) `428/428`
-    - [JanusGraph](#janusgraph-with-cypher-plugin) `413/428`
-    - [Neo4j-Gremlin](#neo4j-gremlin-with-cypher-plugin) `419/428`
-* Without extensions (356 tests total)
-    - [TinkerGraph](#tinkergraph) `359/356`
-    - [Neptune](#neptune) `339/356`
-    - [CosmosDB](#cosmos-db) `263/356`
+* With extensions (429 tests total)
+    - [TinkerGraph](#tinkergraph-with-cypher-extensions) `429/429`
+    - [JanusGraph](#janusgraph-with-cypher-plugin) `414/429`
+    - [Neo4j-Gremlin](#neo4j-gremlin-with-cypher-plugin) `420/429`
+* Without extensions (357 tests total)
+    - [TinkerGraph](#tinkergraph) `357/357`
+    - [Neptune](#neptune) `339/357`
+    - [CosmosDB](#cosmos-db) `263/357`
 
 Each Gremlin implementation has its own specifics, supported features and limitations. Refer to [excluded categories](https://github.com/opencypher/cypher-for-gremlin/tree/master/testware/integration-tests/src/test/java/org/opencypher/gremlin/groups) in [test suites](https://github.com/opencypher/cypher-for-gremlin/tree/master/testware/integration-test-suites/src/test/java/org/opencypher/gremlin/suites) and [SpecificsTest](https://github.com/opencypher/cypher-for-gremlin/blob/master/testware/integration-tests/src/test/java/org/opencypher/gremlin/queries/SpecificsTest.java#L43) to get overview what is supported for each implementation. Each [category](https://github.com/opencypher/cypher-for-gremlin/tree/master/testware/integration-tests/src/test/java/org/opencypher/gremlin/groups) has subcategories with description and examples.
 
