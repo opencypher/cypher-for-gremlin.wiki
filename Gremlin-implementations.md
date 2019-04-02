@@ -9,6 +9,8 @@ Cypher for Gremlin is tested on following Gremlin implementations:
     - [Neptune](#neptune) `339/357`
     - [CosmosDB](#cosmos-db) `263/357`
 
+<img width="400" src="https://docs.google.com/spreadsheets/d/e/2PACX-1vRLI_x6DNtmVbYtn-b94pJJGLbDR976Yuntpf80l1xN98TwZOewOf4tFnmoopGq8EnwN0JFACDldboo/pubchart?oid=1106528740&amp;format=image"/>
+
 Each Gremlin implementation has its own specifics, supported features and limitations. Refer to [excluded categories](https://github.com/opencypher/cypher-for-gremlin/tree/master/testware/integration-tests/src/test/java/org/opencypher/gremlin/groups) in [test suites](https://github.com/opencypher/cypher-for-gremlin/tree/master/testware/integration-test-suites/src/test/java/org/opencypher/gremlin/suites) and [SpecificsTest](https://github.com/opencypher/cypher-for-gremlin/blob/master/testware/integration-tests/src/test/java/org/opencypher/gremlin/queries/SpecificsTest.java#L43) to get overview what is supported for each implementation. Each [category](https://github.com/opencypher/cypher-for-gremlin/tree/master/testware/integration-tests/src/test/java/org/opencypher/gremlin/groups) has subcategories with description and examples.
 
 Instructions for running integration tests are described in [testware package](https://github.com/opencypher/cypher-for-gremlin/tree/master/testware#readme).
