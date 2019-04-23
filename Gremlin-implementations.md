@@ -1,15 +1,25 @@
 Cypher for Gremlin is tested on following Gremlin implementations:
 
-* With [Gremlin Extensions for Cypher Support](https://github.com/opencypher/cypher-for-gremlin/tree/master/tinkerpop/cypher-gremlin-extensions) (429 tests total)
-    - [TinkerGraph](#tinkergraph-with-gremlin-extensions-for-cypher-support) `429/429`
-    - [JanusGraph](#janusgraph-with-cypher-plugin) `414/429`
-    - [Neo4j-Gremlin](#neo4j-gremlin-with-cypher-plugin) `420/429`
-* Without extensions (357 tests total)
-    - [TinkerGraph](#tinkergraph) `357/357`
-    - [Neptune](#neptune) `339/357`
-    - [CosmosDB](#cosmos-db) `263/357`
+* With [Gremlin Extensions for Cypher Support](https://github.com/opencypher/cypher-for-gremlin/tree/master/tinkerpop/cypher-gremlin-extensions)
+    - [TinkerGraph](#tinkergraph-with-gremlin-extensions-for-cypher-support)
+    - [JanusGraph](#janusgraph-with-cypher-plugin)
+    - [Neo4j-Gremlin](#neo4j-gremlin-with-cypher-plugin)
+* Without extensions
+    - [TinkerGraph](#tinkergraph)
+    - [Neptune](#neptune)
+    - [CosmosDB](#cosmos-db)
+
+# Results
+
+[Click](https://docs.google.com/spreadsheets/d/e/2PACX-1vRn3d4ross5VEuEX6m7IZpttIEzzJrtt00UbkDH0UD3A0VAWU7i-ClZU4PSaI3YbDGCQn5vKEX1Hkyr/pubchart?oid=1450592752) to view data
+
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vRn3d4ross5VEuEX6m7IZpttIEzzJrtt00UbkDH0UD3A0VAWU7i-ClZU4PSaI3YbDGCQn5vKEX1Hkyr/pubchart?oid=1450592752&amp;format=image"/>
 
 <img width="600" src="https://docs.google.com/spreadsheets/d/e/2PACX-1vRn3d4ross5VEuEX6m7IZpttIEzzJrtt00UbkDH0UD3A0VAWU7i-ClZU4PSaI3YbDGCQn5vKEX1Hkyr/pubchart?oid=1484632847&amp;format=image"/>
+
+<img width="600" src="https://docs.google.com/spreadsheets/d/e/2PACX-1vRn3d4ross5VEuEX6m7IZpttIEzzJrtt00UbkDH0UD3A0VAWU7i-ClZU4PSaI3YbDGCQn5vKEX1Hkyr/pubchart?oid=1517076405&amp;format=image"/>
+
+** JanusGraph TCK results will be updated soon
 
 Each Gremlin implementation has its own specifics, supported features and limitations. Refer to [excluded categories](https://github.com/opencypher/cypher-for-gremlin/tree/master/testware/integration-tests/src/test/java/org/opencypher/gremlin/groups) in [test suites](https://github.com/opencypher/cypher-for-gremlin/tree/master/testware/integration-test-suites/src/test/java/org/opencypher/gremlin/suites) and [SpecificsTest](https://github.com/opencypher/cypher-for-gremlin/blob/master/testware/integration-tests/src/test/java/org/opencypher/gremlin/queries/SpecificsTest.java#L43) to get overview what is supported for each implementation. Each [category](https://github.com/opencypher/cypher-for-gremlin/tree/master/testware/integration-tests/src/test/java/org/opencypher/gremlin/groups) has subcategories with description and examples.
 
@@ -25,14 +35,14 @@ For some implementations, flavor needs to be configured to adapt the query for s
 
 Tests are executed on [TinkerGraph](http://tinkerpop.apache.org/docs/current/reference/#tinkergraph-gremlin) with [Extensions to Gremlin to enable full support for Cypher functionality](https://github.com/opencypher/cypher-for-gremlin/tree/master/tinkerpop/cypher-gremlin-extensions)
 
-* [Integration tests](https://github.com/opencypher/cypher-for-gremlin/blob/master/testware/integration-test-suites/src/test/java/org/opencypher/gremlin/suites/ExtensionsSuite.java#L62) passing: **428/428**
+* [Integration tests](https://github.com/opencypher/cypher-for-gremlin/blob/master/testware/integration-test-suites/src/test/java/org/opencypher/gremlin/suites/ExtensionsSuite.java#L62)
 * In addition to integration tests, [openCypher TCK](https://github.com/opencypher/cypher-for-gremlin/tree/master/testware/tck) is executed for this implementation. See [Language Support](https://github.com/opencypher/cypher-for-gremlin#language-support) for details
 
 # TinkerGraph
 
 Tests are executed on [TinkerGraph](http://tinkerpop.apache.org/docs/current/reference/#tinkergraph-gremlin)
 
-* [Integration tests](https://github.com/opencypher/cypher-for-gremlin/blob/master/testware/integration-test-suites/src/test/java/org/opencypher/gremlin/suites/NativeTranslationSuite.java) passing: **359/359**
+* [Integration tests](https://github.com/opencypher/cypher-for-gremlin/blob/master/testware/integration-test-suites/src/test/java/org/opencypher/gremlin/suites/NativeTranslationSuite.java)
 * In addition to integration tests, [openCypher TCK](https://github.com/opencypher/cypher-for-gremlin/tree/master/testware/tck) is executed for this implementation. See [Language Support](https://github.com/opencypher/cypher-for-gremlin#language-support) for details
 
 # JanusGraph with Cypher Plugin
@@ -42,14 +52,13 @@ Note that until JanusGraph is [updated to TinkerPop 3.4.0](https://github.com/Ja
 Tests are executed on [JanusGraph](http://janusgraph.org/) 0.3.1
 * [Gremlin Server Cypher Plugin](https://github.com/opencypher/cypher-for-gremlin/tree/master/tinkerpop/cypher-gremlin-server-plugin) installed
 * See specifics [description](https://github.com/opencypher/cypher-for-gremlin/blob/master/testware/integration-tests/src/test/java/org/opencypher/gremlin/groups/SkipWithJanusGraph.java)
-* [Integration tests](https://github.com/opencypher/cypher-for-gremlin/blob/master/testware/integration-test-suites/src/test/java/org/opencypher/gremlin/suites/JanusGraphSuite.java#L62) passing: **413/428**
+* [Integration tests](https://github.com/opencypher/cypher-for-gremlin/blob/master/testware/integration-test-suites/src/test/java/org/opencypher/gremlin/suites/JanusGraphSuite.java#L62)
 
 # Neo4j-Gremlin with Cypher Plugin
 
 Although using Cypher for Gremlin on Neo4j does not make much sense from user perspective (Neo4j supports Cypher natively), [Neo4j-Gremlin](http://tinkerpop.apache.org/docs/current/reference/#neo4j-gremlin) is TinkerPop reference implementation so it makes sense for executing integration tests.
 
 * [Gremlin Server Cypher Plugin](https://github.com/opencypher/cypher-for-gremlin/tree/master/tinkerpop/cypher-gremlin-server-plugin) installed
-* Integration tests passing: **419/428**
 
 # Neptune
 
@@ -58,7 +67,7 @@ Tests are executed on [Amazon Neptune](https://aws.amazon.com/neptune/)
 * Gremlin Extensions for Cypher are not supported
 * See specifics [description](https://github.com/opencypher/cypher-for-gremlin/blob/master/testware/integration-tests/src/test/java/org/opencypher/gremlin/groups/SkipWithNeptune.java)
 * Gremlin query is adapted to database specifics with [NeptuneFlavor](https://github.com/opencypher/cypher-for-gremlin/blob/master/translation/src/main/scala/org/opencypher/gremlin/translation/ir/rewrite/NeptuneFlavor.scala#L26)
-* [Integration tests](https://github.com/opencypher/cypher-for-gremlin/blob/master/testware/integration-test-suites/src/test/java/org/opencypher/gremlin/suites/NeptuneSuite.java#L62): **343/359**
+* [Integration tests](https://github.com/opencypher/cypher-for-gremlin/blob/master/testware/integration-test-suites/src/test/java/org/opencypher/gremlin/suites/NeptuneSuite.java#L62)
 
 # Cosmos DB
 
@@ -68,4 +77,4 @@ Tests are executed on [Cosmos DB](https://docs.microsoft.com/en-us/azure/cosmos-
 * Gremlin Extensions for Cypher are not supported
 * Not all Gremlin steps are [supported](https://docs.microsoft.com/en-us/azure/cosmos-db/gremlin-support#gremlin-steps), some of supported steps have behavior [different](https://github.com/opencypher/cypher-for-gremlin/blob/master/testware/integration-tests/src/test/java/org/opencypher/gremlin/groups/SkipWithCosmosDB.java#L26)  from reference implementation
 * Gremlin query is adapted to database specifics with [CosmosDbFlavor](https://github.com/opencypher/cypher-for-gremlin/blob/master/translation/src/main/scala/org/opencypher/gremlin/translation/ir/rewrite/CosmosDbFlavor.scala#L26)
-* [Integration tests](https://github.com/opencypher/cypher-for-gremlin/blob/master/testware/integration-test-suites/src/test/java/org/opencypher/gremlin/suites/CosmosDBSuite.java#L62) passing **263/359**
+* [Integration tests](https://github.com/opencypher/cypher-for-gremlin/blob/master/testware/integration-test-suites/src/test/java/org/opencypher/gremlin/suites/CosmosDBSuite.java#L62)
