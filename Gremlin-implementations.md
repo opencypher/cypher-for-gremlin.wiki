@@ -53,6 +53,7 @@ Tests are executed on [JanusGraph](http://janusgraph.org/) 0.3.1
 * [Gremlin Server Cypher Plugin](https://github.com/opencypher/cypher-for-gremlin/tree/master/tinkerpop/cypher-gremlin-server-plugin) installed
 * See specifics [description](https://github.com/opencypher/cypher-for-gremlin/blob/master/testware/integration-tests/src/test/java/org/opencypher/gremlin/groups/SkipWithJanusGraph.java)
 * [Integration tests](https://github.com/opencypher/cypher-for-gremlin/blob/master/testware/integration-test-suites/src/test/java/org/opencypher/gremlin/suites/JanusGraphSuite.java#L62)
+* TCK modified to avoid issues with schema restricting data type variations between properties of the same name
 
 # Neo4j-Gremlin with Cypher Plugin
 
