@@ -19,8 +19,6 @@ Cypher for Gremlin is tested on following Gremlin implementations:
 
 <img width="600" src="https://docs.google.com/spreadsheets/d/e/2PACX-1vRn3d4ross5VEuEX6m7IZpttIEzzJrtt00UbkDH0UD3A0VAWU7i-ClZU4PSaI3YbDGCQn5vKEX1Hkyr/pubchart?oid=1517076405&amp;format=image"/>
 
-** JanusGraph TCK results will be updated soon
-
 Each Gremlin implementation has its own specifics, supported features and limitations. Refer to [excluded categories](https://github.com/opencypher/cypher-for-gremlin/tree/master/testware/integration-tests/src/test/java/org/opencypher/gremlin/groups) in [test suites](https://github.com/opencypher/cypher-for-gremlin/tree/master/testware/integration-test-suites/src/test/java/org/opencypher/gremlin/suites) and [SpecificsTest](https://github.com/opencypher/cypher-for-gremlin/blob/master/testware/integration-tests/src/test/java/org/opencypher/gremlin/queries/SpecificsTest.java#L43) to get overview what is supported for each implementation. Each [category](https://github.com/opencypher/cypher-for-gremlin/tree/master/testware/integration-tests/src/test/java/org/opencypher/gremlin/groups) has subcategories with description and examples.
 
 Instructions for running integration tests are described in [testware package](https://github.com/opencypher/cypher-for-gremlin/tree/master/testware#readme).
@@ -49,11 +47,13 @@ Tests are executed on [TinkerGraph](http://tinkerpop.apache.org/docs/current/ref
 
 Note that until JanusGraph is [updated to TinkerPop 3.4.0](https://github.com/JanusGraph/janusgraph/issues/1364) use [Cypher for Gremlin 0.9.13](https://github.com/opencypher/cypher-for-gremlin/releases/tag/v0.9.13) to avoid TinkerPop version incompatibility.
 
-Tests are executed on [JanusGraph](http://janusgraph.org/) 0.3.1
+Tests are executed on JanusGraph 0.3.1 official [Docker Image](https://github.com/JanusGraph/janusgraph-docker)
 * [Gremlin Server Cypher Plugin](https://github.com/opencypher/cypher-for-gremlin/tree/master/tinkerpop/cypher-gremlin-server-plugin) installed
+* TCK modified to avoid issues with schema restricting data type variations between properties of the same name
+* TCK modified to avoid usage of reserved words like `Label` and `key`
+* [ArrayListSerializer](https://github.com/pluradj/janusgraph-attribute-serializer) enabled to support collections if properties.
 * See specifics [description](https://github.com/opencypher/cypher-for-gremlin/blob/master/testware/integration-tests/src/test/java/org/opencypher/gremlin/groups/SkipWithJanusGraph.java)
 * [Integration tests](https://github.com/opencypher/cypher-for-gremlin/blob/master/testware/integration-test-suites/src/test/java/org/opencypher/gremlin/suites/JanusGraphSuite.java#L62)
-* TCK modified to avoid issues with schema restricting data type variations between properties of the same name
 
 # Neo4j-Gremlin with Cypher Plugin
 
