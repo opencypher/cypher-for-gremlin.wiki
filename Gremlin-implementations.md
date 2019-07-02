@@ -60,6 +60,7 @@ Tests are executed on JanusGraph 0.3.1 official [Docker Image](https://github.co
 * TCK modified to avoid issues with schema restricting data type variations between properties of the same name
 * TCK modified to avoid usage of reserved words like `Label` and `key`
 * [ArrayListSerializer](https://github.com/pluradj/janusgraph-attribute-serializer) enabled to support collections if properties.
+* [TCK Predefined Procedures Plugin](https://github.com/opencypher/cypher-for-gremlin/blob/master/testware/tck/README.md#predefined-procedures) installed to test support of [User-defined procedures](https://neo4j.com/docs/java-reference/current/extending-neo4j/procedures-and-functions/procedures/#extending-neo4j-procedures)
 * See specifics [description](https://github.com/opencypher/cypher-for-gremlin/blob/master/testware/integration-tests/src/test/java/org/opencypher/gremlin/groups/SkipWithJanusGraph.java)
 * [Integration tests](https://github.com/opencypher/cypher-for-gremlin/blob/master/testware/integration-test-suites/src/test/java/org/opencypher/gremlin/suites/JanusGraphSuite.java#L62)
 
@@ -68,6 +69,7 @@ Tests are executed on JanusGraph 0.3.1 official [Docker Image](https://github.co
 Although using Cypher for Gremlin on Neo4j does not make much sense from user perspective (Neo4j supports Cypher natively), [Neo4j-Gremlin](http://tinkerpop.apache.org/docs/current/reference/#neo4j-gremlin) is TinkerPop reference implementation so it makes sense for executing integration tests.
 
 * [Gremlin Server Cypher Plugin](https://github.com/opencypher/cypher-for-gremlin/tree/master/tinkerpop/cypher-gremlin-server-plugin) installed
+* [TCK Predefined Procedures Plugin](https://github.com/opencypher/cypher-for-gremlin/blob/master/testware/tck/README.md#predefined-procedures) installed to test support of [User-defined procedures](https://neo4j.com/docs/java-reference/current/extending-neo4j/procedures-and-functions/procedures/#extending-neo4j-procedures)
 
 # Neptune
 
