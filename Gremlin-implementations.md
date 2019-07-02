@@ -29,6 +29,14 @@ Instructions for running integration tests are described in [testware package](h
 
 For some implementations, flavor needs to be configured to adapt the query for system specifics and apply workarounds for target system limitations. See flavor configuration for [client](https://github.com/opencypher/cypher-for-gremlin/tree/master/tinkerpop/cypher-gremlin-server-client#readme) and [console](https://github.com/opencypher/cypher-for-gremlin/tree/master/tinkerpop/cypher-gremlin-console-plugin#usage).
 
+Most frequently used flavors are:
+
+* `TranslatorFlavor.gremlinServer` (default)
+* `TranslatorFlavor.gremlinServer33x`for TinkerPop <3.4.0 without steps introduced in [TinkerPop 3.4.0](http://tinkerpop.apache.org/docs/3.4.0/upgrade/)
+* `TranslatorFlavor.cosmosDb`
+* `TranslatorFlavor.neptune`
+* [see all](https://github.com/opencypher/cypher-for-gremlin/blob/master/translation/src/main/scala/org/opencypher/gremlin/translation/translator/TranslatorFlavor.scala)
+
 # TinkerGraph with Gremlin Extensions for Cypher Support
 
 Tests are executed on [TinkerGraph](http://tinkerpop.apache.org/docs/current/reference/#tinkergraph-gremlin) with [Extensions to Gremlin to enable full support for Cypher functionality](https://github.com/opencypher/cypher-for-gremlin/tree/master/tinkerpop/cypher-gremlin-extensions)
