@@ -53,9 +53,15 @@ Tests are executed on [TinkerGraph](http://tinkerpop.apache.org/docs/current/ref
 
 # JanusGraph with Cypher Plugin
 
-Note that until JanusGraph is [updated to TinkerPop 3.4.0](https://github.com/JanusGraph/janusgraph/issues/1364) use [Cypher for Gremlin 0.9.13](https://github.com/opencypher/cypher-for-gremlin/releases/tag/v0.9.13) to avoid TinkerPop version incompatibility.
+**⚠** Note that [compatible](https://github.com/opencypher/cypher-for-gremlin/tree/master/tinkerpop/cypher-gremlin-server-plugin#installation) version of Cypher for Gremlin required for different JanusGraph releases.
 
-Tests are executed on JanusGraph 0.3.1 official [Docker Image](https://github.com/JanusGraph/janusgraph-docker)
+JanusGraph 0.4.0 uses Scala 2.11, however since 1.0.1 Cypher for Gremlin uses Scala 2.12. To address this:
+
+* Use Cypher for Gremlin `1.0.0`
+* Use Cypher for Gremlin latest version, and remove Scala 2.11 from JanusGraph `rm /path/to/janusgraph/lib/*scala*`. This will break [JanusGraph Spark](https://docs.janusgraph.org/latest/hadoop-tp3.html) capabilities, use this approach only if you don't use Spark.
+
+Tests are executed on JanusGraph 0.4.0, with BerkeleyJE Storage.
+
 * [Gremlin Server Cypher Plugin](https://github.com/opencypher/cypher-for-gremlin/tree/master/tinkerpop/cypher-gremlin-server-plugin) installed
 * TCK modified to avoid issues with schema restricting data type variations between properties of the same name
 * TCK modified to avoid usage of reserved words like `Label` and `key`
