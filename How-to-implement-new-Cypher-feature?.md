@@ -1,4 +1,4 @@
-1. Pick a representative CYPHER query ([tck](https://github.com/opencypher/cypher-for-gremlin/tree/master/testware/tck) might be the source for additional cases)
+1. Pick a representative Cypher query ([tck](https://github.com/opencypher/cypher-for-gremlin/tree/master/testware/tck) might be the source for additional cases)
 1. Find the [translation to Gremlin](http://tinkerpop.apache.org/docs/3.4.4/reference/)
 1. Write [integration test](https://github.com/opencypher/cypher-for-gremlin/tree/master/testware/integration-tests/src/test/java/org/opencypher/gremlin/queries)
     * See where execution fails. Usually, stacktrace is a good indication of the starting point where the translation is not implemented.
